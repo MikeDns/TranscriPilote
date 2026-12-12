@@ -23,14 +23,14 @@ BASE = f"https://{DOMAIN}/"
 RELEASES = "https://github.com/MikeDns/TranscriPilote/releases"
 LATEST = RELEASES + "/latest"
 ISSUES = "https://github.com/MikeDns/TranscriPilote/issues/new/choose"
-CONTACT = "https://mikedansou.me/contact/"
+CONTACT = "https://portfolio.mikedansou.me/contact/"
 LICENSE = "https://github.com/MikeDns/TranscriPilote/blob/main/LICENSE"
 NOTICES = "https://github.com/MikeDns/TranscriPilote/blob/main/THIRD_PARTY_NOTICES.md"
 PUBLISHER = "MikeDns Labs"
 # Même identifiant que la fiche Person du portfolio : un robot comprend que
-# l'auteur de TranscriPilote et Mike Dansou (mikedansou.me) ne font qu'un.
-AUTHOR_URL = "https://mikedansou.me/"
-AUTHOR_ID = "https://mikedansou.me/#mike-dansou"
+# l'auteur de TranscriPilote et Mike Dansou (portfolio.mikedansou.me) ne font qu'un.
+AUTHOR_URL = "https://portfolio.mikedansou.me/"
+AUTHOR_ID = "https://portfolio.mikedansou.me/#mike-dansou"
 CSP = ("default-src 'self'; script-src 'self' 'sha256-Fbh3k6QHVsQkq2kG8FjFcWt5VCx1Bpap6E9fabxFPjs='; "
        "style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; "
        "connect-src https://api.github.com https://nujxmiqbaxgrnvmjyecu.supabase.co; object-src 'none'; "

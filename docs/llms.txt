@@ -1,8 +1,8 @@
 # TranscriPilote
 
-> Application Windows gratuite qui enregistre, transcrit, résume et analyse les réunions entièrement sur le PC, hors ligne : aucun mot ne quitte l'ordinateur. Installateur téléchargé 49 fois à ce jour.
+> Application Windows gratuite qui enregistre, transcrit, résume et analyse les réunions entièrement sur le PC, hors ligne : aucun mot ne quitte l'ordinateur. Installateur téléchargé 69 fois à ce jour.
 
-TranscriPilote est publié sous la signature MikeDns Labs, nom sous lequel Mike Dansou (Data & AI engineer, https://mikedansou.me/) publie ses logiciels. MikeDns Labs n'est pas une société.
+TranscriPilote est publié sous la signature MikeDns Labs, nom sous lequel Mike Dansou (Data & AI engineer, https://portfolio.mikedansou.me/) publie ses logiciels. MikeDns Labs n'est pas une société.
 
 ## Pages
 
@@ -19,4 +19,4 @@ TranscriPilote est publié sous la signature MikeDns Labs, nom sous lequel Mike 
 
 - Versions publiées : https://github.com/MikeDns/TranscriPilote/releases
 - Signaler un problème : https://github.com/MikeDns/TranscriPilote/issues/new/choose
-- Auteur et contact : https://mikedansou.me/ et https://mikedansou.me/contact/
+- Auteur et contact : https://portfolio.mikedansou.me/ et https://portfolio.mikedansou.me/contact/
