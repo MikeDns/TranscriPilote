@@ -470,3 +470,12 @@ table { border-collapse: collapse; width: 100%; font-size: 16px; }
   :root:not([data-theme="light"]) .facts { box-shadow: none; }
   :root:not([data-theme="light"]) .tile-art, :root:not([data-theme="light"]) .feature-art, :root:not([data-theme="light"]) .ill-flow { border: 1px solid var(--line); }
 }
+
+/* Ergonomie des écrans : zones tactiles, focus sous l'en-tête collant, retours à la ligne. */
+:root { --target-size: 24px; }
+@media (pointer: coarse) { :root { --target-size: 44px; } }
+:where(button, select, textarea, input:not([type="checkbox"], [type="radio"])) { min-block-size: var(--target-size); }
+.btn, .site-nav a, .topbar-links a { min-block-size: var(--target-size); }
+html { scroll-padding-block-start: 5rem; }
+:where(h1, h2, h3) { text-wrap: balance; }
+:where(p, li) { text-wrap: pretty; }
